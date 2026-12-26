@@ -7,7 +7,7 @@ export const profiles = [
   { name:'Google Business Profile', meta:'Reviews & directions', logo:'google', href:'https://share.google/NKzwYGSUz1mfMdItd' },
   { name:'Justdial', meta:'Ratings & reviews', logo:'justdial', href:'https://jsdl.in/DT-99LLOU9V12S' },
   { name:'IndiaMART', meta:'B2B listings', logo:'indiamart', href:'https://e7d27.app.goo.gl/A97Q' },
-  { name:'Instagram', meta:'Photos & reels', logo:'instagram', href:'https://www.instagram.com/balajibabycradle_satara' },
+  { name:'Instagram', meta:'Photos & reels', logo:'instagram', href:'https://www.instagram.com/balaji_baby_cradle' },
   { name:'Facebook', meta:'Updates & photos', logo:'facebook', href:'https://www.facebook.com/balajibabycradle' },
   { name:'YouTube', meta:'Factory videos', logo:'youtube', href:'https://www.youtube.com/@jadhav_brothers_satara' },
   { name:'Product Catalogue', meta:'Full range PDF', logo:'catalog', href:'https://drive.google.com/file/d/1ZoXmjOHvcM3vtbQ3UzKAiuQ8X9Ewwtv-/view?usp=drivesdk' },
