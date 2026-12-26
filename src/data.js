@@ -3,6 +3,16 @@ export const bulkMessage = 'Hello, I am interested in wholesale/bulk orders. Ple
 export const address = 'Nele, Satara, Maharashtra 415015';
 export const directions = 'https://www.google.com/maps/place/Balaji+Baby+Cradle/@17.7330493,73.9715511,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc239a3ca16102b:0xb5e53424b905daee!8m2!3d17.7330493!4d73.9715511!16s%2Fg%2F11zzyr0zyc?entry=ttu';
 export const nav = [['Home','home'],['About Us','about'],['Products','products'],['Why Choose Us','why-us'],['Contact','contact']];
+export const profiles = [
+  { name:'Google Business Profile', meta:'Reviews & directions', logo:'google', href:'https://share.google/NKzwYGSUz1mfMdItd' },
+  { name:'Justdial', meta:'Ratings & reviews', logo:'justdial', href:'https://jsdl.in/DT-99LLOU9V12S' },
+  { name:'IndiaMART', meta:'B2B listings', logo:'indiamart', href:'https://e7d27.app.goo.gl/A97Q' },
+  { name:'Instagram', meta:'Photos & reels', logo:'instagram', href:'https://www.instagram.com/balajibabycradle_satara' },
+  { name:'Facebook', meta:'Updates & photos', logo:'facebook', href:'https://www.facebook.com/balajibabycradle' },
+  { name:'YouTube', meta:'Factory videos', logo:'youtube', href:'https://www.youtube.com/@jadhav_brothers_satara' },
+  { name:'Product Catalogue', meta:'Full range PDF', logo:'catalog', href:'https://drive.google.com/file/d/1ZoXmjOHvcM3vtbQ3UzKAiuQ8X9Ewwtv-/view?usp=drivesdk' },
+  { name:'Cradle Fitting Video', meta:'Watch how it fits', logo:'cradle', href:'https://drive.google.com/file/d/15QZYbV7vNf2SvUqssa88qv9CPlTiyjn_/view?usp=drivesdk' }
+];
 export const products = [
  {title:'Baby Cradle',category:'Baby Cradle',image:'category-cradle-purple.jpg',crop:'category',tag:'MADE FOR LITTLE DREAMERS',description:'Strong, thoughtfully made cradles for comfortable everyday rest.',features:['Durable steel construction','Premium finish and careful assembly','Customised manufacturing available'],message:'Hello Balaji Baby Cradle, I am interested in your Baby Cradle. Please share designs, colours and pricing.'},
  {title:'Folding Tent Mosquito Net',category:'Folding Tent Mosquito Net',image:'folding-tent-mosquito-net-2.jpg',crop:'category',tag:'EASY PROTECTION',description:'A quick-folding tent net for comfortable nights at home.',features:['Easy to open and fold away','Fine breathable mesh','Premium and heavy quality fabric'],message:'Hello, I am interested in your Folding Tent Mosquito Net. Please share sizes and pricing.'},
